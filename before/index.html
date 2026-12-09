@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박서연 · Backend Portfolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8ee;color:#20291d;font:16px/1.7 system-ui,sans-serif;word-break:keep-all}main,footer{width:min(1080px,calc(100% - 36px));margin:auto}header{margin:24px 0 56px;padding:clamp(24px,7vw,76px);border-radius:24px;background:linear-gradient(115deg,#f4e99f,#dcebbd)}h1{font-size:clamp(3rem,9vw,6rem);line-height:1;margin:16px 0}header p{max-width:42ch}a{color:inherit;text-underline-offset:4px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}article{padding:20px;border:1px solid #d5dacb;border-radius:18px;background:#fffef8}.art{display:block;width:100%;height:122px;border-radius:12px}.travel{background:#e2ebd1}.wallet{background:#dcebef}.recipe{background:#f4e6ce}.stars{background:#eae1f2}small{display:block;margin-top:16px;font-weight:700;letter-spacing:.1em}h3{margin:4px 0}section{margin-bottom:44px}footer{padding:20px 0;border-top:1px solid #d5dacb}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+
+.profile-details { border-top:1px solid #c9d2bf; }
+.detail-panel { display:grid; grid-template-columns:minmax(155px,1fr) minmax(0,2fr); gap:16px 32px; padding:30px 0; border-bottom:1px solid #c9d2bf; }
+.detail-heading h2 { margin:4px 0 0; }
+.eyebrow { color:#516247; font:700 .75rem/1.5 ui-monospace,monospace; letter-spacing:.12em; }
+.detail-panel h3 { font-size:.9rem; color:#516247; }
+.tags { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:8px 0 14px; }
+.tags:last-child { margin-bottom:0; }
+.tags li { padding:3px 11px; border-radius:5px; background:#e7edd9; font-size:.9rem; }
+.timeline { list-style:none; padding:0; margin:0; }
+.timeline li { display:grid; grid-template-columns:10rem 1fr; gap:4px 16px; padding:10px 0; border-bottom:1px solid #d5dacb; }
+.timeline li:first-child { padding-top:0; }
+.timeline li:last-child { border:0; padding-bottom:0; }
+.timeline span { color:#516247; font-size:.85rem; font-variant-numeric:tabular-nums; }
+.portfolio-footer { display:flex; flex-wrap:wrap; gap:12px 20px; justify-content:space-between; align-items:center; padding:20px 0; margin-bottom:20px; border:0; }
+.portfolio-footer strong { display:block; }
+@media(max-width:640px) {
+  .detail-panel { grid-template-columns:1fr; }
+  .timeline li { grid-template-columns:1fr; }
+}
+
+/* Alternate layout for the sections below Projects. */
+.profile-details { border:0; }
+.detail-panel { grid-template-columns:1fr; gap:16px; }
+.skills {
+  padding:clamp(22px,5vw,44px);
+  border:0;
+  border-radius:20px;
+  background:#b9cda6;
+  color:#20291d;
+}
+.skills .eyebrow, .skills h3 { color:#516247; }
+.skills .detail-heading h2 { font-size:clamp(1.5rem,4vw,2.2rem); }
+.skills > div:last-child {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px 28px;
+}
+.skills .tags { margin-bottom:0; }
+.skills .tags li { background:#f8faf1; color:#354631; }
+.experience { padding:34px 0 10px; border:0; }
+.timeline {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px 16px;
+}
+.timeline li, .timeline li:first-child, .timeline li:last-child {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:14px 16px;
+  border:0;
+  border-left:3px solid #a9bb88;
+  background:#eff2e5;
+}
+.portfolio-footer { border-top:1px solid #c9d2bf; }
+@media(max-width:640px) {
+  .skills > div:last-child, .timeline { grid-template-columns:1fr; }
+}
+</style>
+<main>
+<header><strong>BACKEND PORTFOLIO</strong><h1>박서연</h1><p>Java와 Spring Boot로 백엔드를 개발합니다. 기능을 만들기 전에 사용 흐름을 정리하고, API 변경 사항은 팀에 빠르게 공유합니다.</p><a href="#projects">프로젝트 보기 ↓</a></header>
+<section id="projects"><h2>프로젝트</h2>
+<div class="grid">
+<article><svg class="art travel" viewBox="0 0 400 110" aria-hidden="true" fill="none" stroke="#466139" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M110 76c30 0 31-38 61-38s31 28 59 28 31-28 60-28" stroke-dasharray="5 6"/><circle cx="110" cy="76" r="8"/><circle cx="290" cy="38" r="8"/><path d="M183 32c0 10 17 25 17 25s17-15 17-25a17 17 0 0 0-34 0z"/><circle cx="200" cy="32" r="5"/></svg><small>01 / TRAVEL</small><h3>여기도</h3><p>지역별 추천 코스와 축제를 탐색하고 다녀온 곳을 기록하는 여행 서비스입니다.</p><p>백엔드 · Spring Boot · MySQL · REST API</p><a href="https://github.com/yeogido">여기도 GitHub ↗</a></article>
+<article><svg class="art wallet" viewBox="0 0 400 110" aria-hidden="true" fill="none" stroke="#24596c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="142" y="25" width="104" height="62" rx="10"/><path d="M142 44h104m-88 26h26m64-33 12 4v47a10 10 0 0 1-10 10h-86"/></svg><small>02 / MEMBERSHIP</small><h3>Barkit</h3><p>멤버십과 매장을 연결하는 통합 지갑 서비스입니다.</p><p>백엔드 · Spring Boot · MySQL · REST API</p><a href="https://github.com/Barkit-UMC">Barkit GitHub ↗</a></article>
+<article><svg class="art recipe" viewBox="0 0 400 110" aria-hidden="true" fill="none" stroke="#855622" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M147 53h106c0 23-22 38-53 38s-53-15-53-38zm35 38-6 7h48l-6-7m-46-49c-12-10 12-12 0-24m28 24c-12-10 12-12 0-24m28 24c-12-10 12-12 0-24"/></svg><small>03 / RECIPE</small><h3>냠토리</h3><p>AI 기반 맞춤형 레시피 추천 서비스입니다.</p><p>백엔드 · Spring Boot · MySQL · REST API</p><a href="https://github.com/nyamtori/BE">냠토리 GitHub ↗</a></article>
+<article><svg class="art stars" viewBox="0 0 400 110" aria-hidden="true" fill="none" stroke="#654881" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m130 69 45-41 54 48 47-36m-80-8 4-12 4 12 12 4-12 4-4 12-4-12-12-4z"/><circle cx="130" cy="69" r="5"/><circle cx="175" cy="28" r="5"/><circle cx="229" cy="76" r="5"/><circle cx="276" cy="40" r="5"/></svg><small>04 / WEB</small><h3>오하아사</h3><p>일본 운세 콘텐츠를 모아 보여주는 서비스입니다.</p><p>TypeScript · JavaScript · HTML · CSS · Node.js</p><a href="https://github.com/NcubeSummerProjectTeam2">오하아사 GitHub ↗</a></article>
+</div></section>
+<section class="profile-details" aria-label="기술과 활동">
+  <div class="detail-panel skills">
+    <div class="detail-heading">
+      <span class="eyebrow">TOOLKIT</span>
+      <h2>사용한 기술</h2>
+    </div>
+    <div>
+      <div>
+      <h3>Backend &amp; Database</h3>
+    <ul class="tags">
+      <li>Java</li><li>Spring Boot</li><li>Node.js</li><li>MySQL</li><li>REST API</li>
+    </ul>
+      </div>
+      <div>
+    <h3>Web</h3>
+    <ul class="tags">
+      <li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+    </ul>
+      </div>
+    </div>
+  </div>
+  <div class="detail-panel experience">
+    <div class="detail-heading">
+      <span class="eyebrow">EXPERIENCE</span>
+      <h2>활동</h2>
+    </div>
+    <div>
+      <ol class="timeline">
+      <li><span>2026.03 시작</span><strong>UMC 10기 Spring Boot 파트</strong></li>
+      <li><span>2025.09 – 2026.02</span><strong>UMC 9기 Spring Boot 파트</strong></li>
+      <li><span>2025.03 – 2025.08</span><strong>컴퓨터공학부 학회 N-CUBE</strong></li>
+      <li><span>2023.03 입학</span><strong>한국외국어대학교 컴퓨터공학부</strong></li>
+    </ol>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="portfolio-footer">
+  <div><span class="eyebrow">SEOYEON PARK</span><strong>박서연</strong></div>
+  <a href="https://github.com/Seoyeon-park0103">GitHub 프로필 ↗</a>
+</footer>

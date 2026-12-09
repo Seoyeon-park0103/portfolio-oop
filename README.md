@@ -10,6 +10,7 @@
 ## 실행 방법
 
 'index.html'과 'projects.js'를 같은 폴더에 두고 'index.html'을 브라우저에서 엽니다. 프로젝트 섹션의 '기술별 보기' 메뉴에서 원하는 기술을 선택합니다.
+[GitHub Pages에서 실행하기](https://seoyeon-park0103.github.io/portfolio-oop/)
 
 ## 객체의 역할과 협력
 
@@ -40,3 +41,10 @@
 | 정상 동작 | 'JavaScript'를 선택함 | 오하아사 1개를 표시함 | 자동 확인에서 1개를 확인함 |
 | 상태 유지 | 필터 적용 후 '전체'를 선택함 | 원래 순서대로 프로젝트 4개를 표시함 | 자동 확인에서 4개가 다시 표시되는 것을 확인함 |
 | 잘못된 요청 | 'JavaScript'를 선택한 뒤 등록되지 않은 태그를 코드로 전달함 | 잘못된 요청을 거부하고 기존 결과 1개를 유지함 | 자동 확인에서 기존 결과 1개가 유지되는 것을 확인함 |
+잘못된 태그 요청은 실행 페이지의 개발자 도구 콘솔에서 아래 코드로 확인할 수 있습니다.
+
+```js
+const list = new ProjectList([new Project("JavaScript"), new Project("Spring Boot")]);
+list.selectTag("JavaScript");
+console.log(list.selectTag("없는 기술")); // false
+console.log(list.visibleProjects().map(project => project.tags)); // [["JavaScript"]]

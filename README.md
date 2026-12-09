@@ -4,7 +4,8 @@
 
 기존 포트폴리오는 프로젝트 4개를 한 목록에 표시했습니다. 방문자가 특정 기술을 사용한 프로젝트를 찾으려면 각 카드의 기술 설명을 읽어야 했습니다. 이를 개선하기 위해 프로젝트 섹션에 '기술별 보기' 메뉴를 추가했습니다. 메뉴에서 'Spring Boot'나 'JavaScript'를 선택하면 해당 기술을 사용한 프로젝트만 표시합니다. '전체'를 선택하면 모든 프로젝트를 원래 순서대로 표시합니다.
 
-[수정 전 index.html 보기](https://github.com/Seoyeon-park0103/seoyeon-park0103.github.io/blob/3e30598/index.html)
+[수정 전 HTML 보기](before/index.html)
+[수정 후 HTML 보기](index.html)
 
 ## 실행 방법
 
